@@ -137,3 +137,6 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--mint);outline-offse
   .game-topbar{height:57px;padding:10px}.game-brand span{font-size:20px}.game-brand small{display:none}.game-status{font-size:8px;max-width:115px}.game-actions{gap:7px}.game-control,.close-game{width:32px;height:32px}.game-bottom-bar{font-size:7px;padding:10px}.game-bottom-bar span:last-child{display:none}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.startup{visibility:hidden!important;opacity:0!important}}
+
+/* UGN public visit counter */
+#ugn-visit-counter{display:inline-flex;align-items:center;vertical-align:middle;width:max-content;max-width:100%;padding:4px 7px;border:1px solid #514373;border-radius:6px;background:#10162a;color:#e6edff;font:600 11px/1.2 system-ui,sans-serif;letter-spacing:0;white-space:nowrap;pointer-events:none;box-sizing:border-box}#ugn-visit-counter img{display:block;height:20px;width:auto;max-width:100%;object-fit:contain}#ugn-visit-counter[hidden],#ugn-visit-counter [hidden]{display:none!important}
