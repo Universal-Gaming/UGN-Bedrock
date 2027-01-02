@@ -142,6 +142,8 @@ jobs:
           cp -a upstream/dist/. public/client/
           cp ugn/index.html ugn/landing.css ugn/app.js ugn/scene.js ugn/client-config.js ugn/favicon.svg ugn/server-config.json ugn/mouse-test.html ugn/mouse-test.css ugn/mouse-test.js public/
           cp ugn/ugn-analytics-consent.js ugn/ugn-analytics-consent.css public/
+          cp ugn/robots.txt ugn/sitemap.xml ugn/b3719f7716bd709fcad9f806c109d855.txt public/
+          test -s public/b3719f7716bd709fcad9f806c109d855.txt
           cp ugn/THIRD_PARTY_NOTICES.md public/THIRD_PARTY_NOTICES.md
           touch public/.nojekyll
           cat > public/client/ugn-build.json <<'EOF'
